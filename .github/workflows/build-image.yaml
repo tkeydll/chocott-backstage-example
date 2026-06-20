@@ -34,7 +34,7 @@ jobs:
 
     steps:
     - name: checkout
-      uses: actions/checkout@v6
+      uses: actions/checkout@v7
 
     # see: https://github.com/docker/login-action#github-container-registry
     - name: Log in to the Container registry
